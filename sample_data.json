@@ -1,0 +1,18 @@
+[
+    {
+        "title": "A Light in the Attic",
+        "author": "Shel Silverstein",
+        "rating": "Three",
+        "description": "It's hard to believe that it's been twenty years since Shel Silverstein's A Light in the Attic was first published. To celebrate, HarperCollins is releasing a special edition with twelve never-before-seen poems and drawings. Silverstein's whimsical and often weird poems are a delight for children and adults alike.",
+        "book_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "reviews": "14 reviews"
+    },
+    {
+        "title": "Tipping the Velvet",
+        "author": "Sarah Waters",
+        "rating": "Two",
+        "description": "Nan King, an oyster girl, is captivated by the music hall phenomenon Kitty Butler, a male impersonator extraordinary. Follow their journey through the late Victorian world of cross-dressing, love, and betrayal.",
+        "book_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+        "reviews": "20 reviews"
+    }
+]
